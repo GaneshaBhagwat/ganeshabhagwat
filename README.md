@@ -1,74 +1,77 @@
-# 👋 Hi, I'm Ganesha Bhagwat!
+# 👋 Hi, I'm Ganesha Bhagwat
 
-### 💻 Information Technology Student | AI/ML Enthusiast | Developer
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Information+Technology+Student;AI+%2F+ML+Enthusiast;Software+Developer;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Inter\&weight=500\&size=22\&pause=1000\&color=2563EB\&center=true\&vCenter=true\&width=600\&lines=Information+Technology+Student;AI+%2F+ML+Enthusiast;Software+Developer;Always+Learning+and+Building)" alt="Typing SVG" />
+\</p>
 
-I'm a third-year B.Tech Information Technology student passionate about building software applications and exploring Artificial Intelligence and Machine Learning.
-
-- 🎓 Studying Information Technology at Sanjivani College of Engineering.
-- 🤖 Exploring Machine Learning, Deep Learning and LLMs.
-- 💻 Interested in Java, Python and Full Stack Development.
-- 🚀 Building practical projects and learning new technologies.
-- 🌱 Always learning, building and improving!
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=GaneshaBhagwat&style=flat&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=GaneshaBhagwat\&style=flat\&color=2563EB\&label=PROFILE+VIEWS)" alt="Profile views" />
+\</p>
 
 ---
 
-### 🛠️ Tech Stack
+## About Me
+
+I'm a third-year B.Tech Information Technology student at **Sanjivani College of Engineering**, passionate about technology and building practical solutions.
+
+- 🎓 B.Tech in Information Technology
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 💻 Exploring Software Development and Full Stack Development
+- 🧠 Learning Data Structures, Algorithms and Problem Solving
+- 🌱 Always curious to learn new technologies and improve my skills
+
+---
+
+## Technical Skills
 
 **Programming Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" />
+\</p>
 
-**Development & Tools**
+**Development & Technologies**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,angular,html,css,firebase,mysql,git,github,vscode,fastapi](https://skillicons.dev/icons?i=react,angular,html,css,firebase,mysql,git,github,vscode,fastapi)" />
+\</p>
 
----
+**Areas of Interest**
 
-### 🚀 Featured Projects
-
-**1. Applied Machine Learning for Industry Solution**
-
-Practical machine learning assignments focused on industry-related problems.
-
-[View Repository](https://github.com/GaneshaBhagwat/Applied-Machine-Learning-for-Industry-Solution)
-
-**2. Resume Analyzer**
-
-An AI-based project focused on analyzing resumes.
-
-[Explore my repositories](https://github.com/GaneshaBhagwat?tab=repositories)
+`Artificial Intelligence` `Machine Learning` `Deep Learning` `LLMs` `Software Development`
 
 ---
 
-### 📊 GitHub Statistics
+## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GaneshaBhagwat&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshaBhagwat&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-### 🏆 GitHub Achievements
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=GaneshaBhagwat&theme=tokyonight&no-frame=true&row=1)
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=GaneshaBhagwat&show_icons=true&hide_border=true&theme=default&title_color=2563EB&icon_color=2563EB&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=GaneshaBhagwat\&show_icons=true\&hide_border=true\&theme=default\&title_color=2563EB\&icon_color=2563EB\&include_all_commits=true)" alt="GitHub Stats" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshaBhagwat&layout=compact&hide_border=true&theme=default&title_color=2563EB](https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshaBhagwat\&layout=compact\&hide_border=true\&theme=default\&title_color=2563EB)" alt="Top Languages" />
+\</p>
 
 ---
 
-### 🌐 Connect With Me
+## GitHub Contribution Activity
 
-- 💼 LinkedIn: [Add your LinkedIn profile URL]
-- 📧 Email: [Add your email address]
-- 🐙 GitHub: [GaneshaBhagwat](https://github.com/GaneshaBhagwat)
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=GaneshaBhagwat&theme=minimal&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=GaneshaBhagwat\&theme=minimal\&hide_border=true\&area=true)" width="100%" alt="Contribution Graph" /> \</p>
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=GaneshaBhagwat&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+## Connect With Me
 
-### 💡 "Keep Learning. Keep Building. Keep Growing." 🚀
+\<p align="left">
+&#x20; \<a href="[https://github.com/GaneshaBhagwat](https://github.com/GaneshaBhagwat)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+📧 Email: Add your email address here.
+
+---
+
+\<p align="center">
+&#x20; \<i>"Keep Learning. Keep Building. Keep Growing."\</i> 🚀
+\</p>
