@@ -67,6 +67,10 @@ I'm always interested in connecting with people, sharing knowledge and exploring
 
 ---
 
-\<p align="center">   \<i>"Great things are built through curiosity, consistency and continuous learning."\</i> \</p>
+\<p align="center">
+&#x20; \<i>"Great things are built through curiosity, consistency and continuous learning."\</i>
+\</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=GaneshaBhagwat&style=flat-square&color=6B705C&label=VISITORS](https://komarev.com/ghpvc/?username=GaneshaBhagwat\&style=flat-square\&color=6B705C\&label=VISITORS)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=GaneshaBhagwat&style=flat-square&color=6B705C&label=VISITORS](https://komarev.com/ghpvc/?username=GaneshaBhagwat\&style=flat-square\&color=6B705C\&label=VISITORS)" />
+\</p>
