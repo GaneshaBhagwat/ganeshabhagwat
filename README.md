@@ -1,26 +1,23 @@
-\<!-- PROFILE HEADER -->
+# Ganesha Bhagwat
 
-\<h1 align="center">Hi, I'm Ganesha Bhagwat 👋\</h1>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=22&pause=1200&color=2563EB&width=600&lines=Information+Technology+Student;AI+%26+Machine+Learning+Enthusiast;Aspiring+Software+Developer;Always+Learning+and+Growing)
 
-\<h3 align="center">Information Technology Student | AI & Machine Learning Enthusiast\</h3>
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Passionate+About+Technology;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Skills+Through+Projects](https://readme-typing-svg.demolab.com?font=Inter\&weight=500\&size=19\&duration=3000\&pause=1000\&color=2563EB\&center=true\&vCenter=true\&width=550\&lines=Passionate+About+Technology;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Skills+Through+Projects)" alt="Typing introduction" /> \</p>
-
-\<p align="center">   \<a href="[https://github.com/GaneshaBhagwat](https://github.com/GaneshaBhagwat)">     \<img src="[https://img.shields.io/badge/GitHub-GaneshaBhagwat-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-GaneshaBhagwat-181717?style=flat-square\&logo=github)" alt="GitHub"/>   \</a>   \<img src="[https://komarev.com/ghpvc/?username=GaneshaBhagwat&style=flat-square&color=2563EB&label=Profile+Views](https://komarev.com/ghpvc/?username=GaneshaBhagwat\&style=flat-square\&color=2563EB\&label=Profile+Views)" alt="Profile views"/> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-GaneshaBhagwat-181717?style=flat-square&logo=github)](https://github.com/GaneshaBhagwat)
+![Focus](https://img.shields.io/badge/Focus-Artificial%20Intelligence-2563EB?style=flat-square)
 
 ---
 
 ## About Me
 
-I am a third-year **B.Tech Information Technology student** at Sanjivani College of Engineering, with a strong interest in software development and Artificial Intelligence.
+I am a third-year B.Tech Information Technology student at **Sanjivani College of Engineering**.
 
-I enjoy learning new technologies, solving problems, and applying my knowledge to practical applications.
+I am passionate about technology, software development, and exploring intelligent solutions using Artificial Intelligence and Machine Learning.
 
-- 🎓 Pursuing B.Tech in Information Technology
-- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🎓 B.Tech in Information Technology
+- 🤖 Exploring AI, Machine Learning and Deep Learning
 - 💻 Interested in Software and Application Development
-- 🧠 Improving problem-solving and programming skills
-- 🌱 Continuously learning and growing as a developer
+- 🧠 Improving my programming and problem-solving skills
+- 🌱 Always learning and exploring new technologies
 
 ---
 
@@ -28,51 +25,53 @@ I enjoy learning new technologies, solving problems, and applying my knowledge t
 
 **Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" alt="Programming languages"/>
-\</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **Frameworks & Technologies**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,angular,html,css,firebase,mysql,git,github,androidstudio](https://skillicons.dev/icons?i=react,angular,html,css,firebase,mysql,git,github,androidstudio)" alt="Technologies"/> \</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Other Areas**
+**Tools**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-3776AB?style=flat-square](https://img.shields.io/badge/Machine_Learning-3776AB?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Deep_Learning-6A5ACD?style=flat-square](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/LLMs-2563EB?style=flat-square](https://img.shields.io/badge/LLMs-2563EB?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-009688?style=flat-square](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+
+**Areas of Interest**
+
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `LLMs` · `Software Development`
 
 ---
 
 ## GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=GaneshaBhagwat&show_icons=true&hide_border=true&theme=default&title_color=2563EB&icon_color=2563EB](https://github-readme-stats.vercel.app/api?username=GaneshaBhagwat\&show_icons=true\&hide_border=true\&theme=default\&title_color=2563EB\&icon_color=2563EB)" alt="GitHub Statistics"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshaBhagwat&layout=compact&hide_border=true&theme=default&title_color=2563EB](https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshaBhagwat\&layout=compact\&hide_border=true\&theme=default\&title_color=2563EB)" alt="Top Languages"/>
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GaneshaBhagwat&show_icons=true&theme=default&hide_border=true&title_color=2563EB&icon_color=2563EB)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshaBhagwat&layout=compact&theme=default&hide_border=true&title_color=2563EB)
 
 ---
 
 ## Contribution Activity
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=GaneshaBhagwat&theme=minimal&hide_border=true&area=true&color=2563EB&line=2563EB](https://github-readme-activity-graph.vercel.app/graph?username=GaneshaBhagwat\&theme=minimal\&hide_border=true\&area=true\&color=2563EB\&line=2563EB)" width="100%" alt="GitHub Contribution Activity"/> \</p>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=GaneshaBhagwat&bg_color=ffffff&color=475569&line=2563eb&point=2563eb&area=true&hide_border=true)
 
 ---
 
-## Let's Connect
+## Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/GaneshaBhagwat](https://github.com/GaneshaBhagwat)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" >
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GaneshaBhagwat)
 
-\<p align="center">
-&#x20; \<i>Learning today, building tomorrow.\</i>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+---
+
+*Continuous Learning. Creative Thinking. Consistent Growth.*
+
+![Profile Views](https://komarev.com/ghpvc/?username=GaneshaBhagwat&style=flat-square&color=2563EB&label=PROFILE+VIEWS)
